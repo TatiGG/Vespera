@@ -15,6 +15,8 @@ Vespera — место для неспешного письма на Mac. Тём
 
 **Подготовленная Beta-сборка: Apple Silicon · macOS 13 Ventura или новее**
 
+![Печать в Vespera и переключение света кликом по каретке](assets/vespera-demo.gif)
+
 ### Скачать
 
 [⬇ Скачать Vespera 1.0 Beta (.dmg)](https://github.com/TatiGG/Vespera/releases/download/v1.0-beta.1/Vespera-1.0-Beta.dmg)
