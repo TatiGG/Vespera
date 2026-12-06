@@ -1,0 +1,14 @@
+Звуки «Каретки»
+
+Профиль «Настоящая Erika 5» нарезан из записи механической машинки Erika 5:
+  «WWS Typewriter.ogg» — Work With Sounds / Konrad Gutkowski,
+  Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0
+  https://commons.wikimedia.org/wiki/File:WWS_Typewriter.ogg
+  Изменения: запись разрезана на отдельные удары, отфильтрована и нормализована.
+
+Звонок конца строки:
+  «typewriter-ding-near-mono» — _stubb (freesound.org/people/_stubb/sounds/406243),
+  CC0 1.0 (общественное достояние),
+  https://commons.wikimedia.org/wiki/File:406243_stubb_typewriter-ding-near-mono.wav
+
+Остальные профили звука синтезируются программно.

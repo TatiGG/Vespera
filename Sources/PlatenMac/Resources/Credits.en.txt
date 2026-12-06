@@ -1,0 +1,17 @@
+Vespera sound acknowledgements
+
+Mechanical typewriter recordings:
+"WWS Typewriter.ogg" — Work With Sounds / Konrad Gutkowski.
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:WWS_Typewriter.ogg
+Changes stated in the supplied credits: the recording was cut into individual strikes, filtered and normalized.
+
+End-of-line bell:
+"typewriter-ding-near-mono" — _stubb.
+CC0 1.0 (public domain dedication).
+https://creativecommons.org/publicdomain/zero/1.0/
+https://freesound.org/people/_stubb/sounds/406243/
+https://commons.wikimedia.org/wiki/File:406243_stubb_typewriter-ding-near-mono.wav
+
+Other retained sound synthesis is original code for Vespera.

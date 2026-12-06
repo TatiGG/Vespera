@@ -1,0 +1,40 @@
+# Track only the application, tests, scripts, release references and public docs.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/KNOWN-ISSUES.md
+!/Package.swift
+!/Package.resolved
+!/Sources/
+!/Tests/
+!/Scripts/
+!/Release/
+
+# Generated output and local state at any depth
+.DS_Store
+.build/
+.build-*/
+Build/
+*.app/
+*.dmg
+*.zip
+*.dSYM/
+*.log
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+
+# Credentials, signing and private local configuration
+.env
+.env.*
+*.p12
+*.pfx
+*.key
+*.pem
+*.mobileprovision
+*.provisionprofile
+
+# User libraries and exported backups
+*.platenbackup
+Library.json
