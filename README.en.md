@@ -16,7 +16,7 @@ For novels, journals, letters and thoughts that deserve a little time.
 
 ### Download
 
-A test release is being prepared. The DMG has not been published in this repository yet. Once available, it will appear under Releases.
+[⬇ Download Vespera 1.0 Beta (.dmg)](https://github.com/TatiGG/Vespera/releases/download/v1.0-beta.1/Vespera-1.0-Beta.dmg)
 
 ### Features
 
@@ -33,13 +33,13 @@ A test release is being prepared. The DMG has not been published in this reposit
 
 ### Installing the beta
 
-Once the test DMG is published:
+Installation:
 
 1. Download it from Releases and open it.
 2. Drag Vespera into Applications.
 3. Eject the image and launch Vespera from Applications.
 
-The current test build has no Developer ID signature or notarization, so macOS may block it. Do not disable system security. Installation and launch on another Mac still need verification; this is not a final public release.
+The current test build has no Developer ID signature or notarization, so macOS may block it. Do not disable system security. This is a beta release, not a final release.
 
 Back up your library before replacing an installed version. The prepared DMG supports Apple Silicon; an Intel build has not been prepared.
 
