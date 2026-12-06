@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Sources/PlatenMac/Resources/AppIcon-1024.png" width="144" alt="Vespera — roses and thorned vines surrounding the letter V">
+  <img src="assets/vespera-icon.png" width="144" alt="Vespera — roses and thorned vines surrounding the letter V">
 </p>
 
 <h1 align="center">Vespera</h1>
@@ -16,7 +16,7 @@ For novels, journals, letters and thoughts that deserve a little time.
 
 ### Download
 
-A test release is being prepared. The DMG has not been published in this repository yet. Once available, it will appear under [Releases](https://github.com/TatiGG/Vespera/releases).
+A test release is being prepared. The DMG has not been published in this repository yet. Once available, it will appear under Releases.
 
 ### Features
 
@@ -45,7 +45,7 @@ Back up your library before replacing an installed version. The prepared DMG sup
 
 ### Feedback
 
-Send feedback to [pr.tamedvedeva@gmail.com](mailto:pr.tamedvedeva@gmail.com) or open an [Issue](https://github.com/TatiGG/Vespera/issues).
+Send feedback to [pr.tamedvedeva@gmail.com](mailto:pr.tamedvedeva@gmail.com) or open an issue in the Issues tab.
 
 ### Credits and rights
 
@@ -53,6 +53,6 @@ Erika 5 sounds are derived from **WWS Typewriter**, by Work With Sounds / Konrad
 
 The **typewriter-ding-near-mono** bell is by _stubb, CC0 1.0. [Source](https://commons.wikimedia.org/wiki/File:406243_stubb_typewriter-ding-near-mono.wav).
 
-See [CREDITS](Sources/PlatenMac/Resources/Erika/CREDITS.txt) and the [resource register](Release/RESOURCE-REGISTER.csv). No source-code licence has been selected yet. Free availability does not grant unrestricted rights to the code or assets.
+See [CREDITS](CREDITS.txt). No source-code licence has been selected yet. Free availability does not grant unrestricted rights to the code or assets.
 
-Developer information: [building, testing and project structure](DEVELOPMENT.md).
+[Privacy information — draft for review](PRIVACY.md).

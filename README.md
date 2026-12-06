@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Sources/PlatenMac/Resources/AppIcon-1024.png" width="144" alt="Vespera — roses and thorned vines surrounding the letter V">
+  <img src="assets/vespera-icon.png" width="144" alt="Vespera — roses and thorned vines surrounding the letter V">
 </p>
 
 <h1 align="center">Vespera</h1>
@@ -17,7 +17,7 @@ Vespera — место для неспешного письма на Mac. Тём
 
 ### Скачать
 
-Готовится тестовый выпуск. DMG пока не опубликован в этом репозитории. После публикации файл появится в [Releases](https://github.com/TatiGG/Vespera/releases).
+Готовится тестовый выпуск. DMG пока не опубликован в этом репозитории. После публикации файл появится в Releases.
 
 ### Возможности
 
@@ -46,7 +46,7 @@ Vespera — место для неспешного письма на Mac. Тём
 
 ### Обратная связь
 
-Нашли ошибку или хотите предложить улучшение? Напишите на [pr.tamedvedeva@gmail.com](mailto:pr.tamedvedeva@gmail.com) или создайте [Issue](https://github.com/TatiGG/Vespera/issues).
+Нашли ошибку или хотите предложить улучшение? Напишите на [pr.tamedvedeva@gmail.com](mailto:pr.tamedvedeva@gmail.com) или создайте Issue в разделе Issues.
 
 ### Благодарности и права
 
@@ -54,6 +54,6 @@ Vespera — место для неспешного письма на Mac. Тём
 
 Звонок **typewriter-ding-near-mono** — _stubb, CC0 1.0. [Источник](https://commons.wikimedia.org/wiki/File:406243_stubb_typewriter-ding-near-mono.wav).
 
-Подробности: [CREDITS](Sources/PlatenMac/Resources/Erika/CREDITS.txt) и [реестр ресурсов](Release/RESOURCE-REGISTER.csv). Лицензия на исходный код пока не назначена; бесплатность приложения не означает разрешения на произвольное использование его кода и ресурсов.
+Подробности: [CREDITS](CREDITS.txt). Лицензия на исходный код пока не назначена; бесплатность приложения не означает разрешения на произвольное использование его кода и ресурсов.
 
-Информация для разработчиков: [сборка, тесты и структура проекта](DEVELOPMENT.md).
+[Конфиденциальность — проект для согласования](PRIVACY.md).

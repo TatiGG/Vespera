@@ -1,42 +1,11 @@
-# Track only the application, tests, scripts, release references and public docs.
+# Public presentation only; keep application sources and private files local.
 /*
 !/.gitignore
-!/.gitattributes
 !/README.md
 !/README.en.md
-!/DEVELOPMENT.md
-!/KNOWN-ISSUES.md
-!/Package.swift
-!/Package.resolved
-!/Sources/
-!/Tests/
-!/Scripts/
-!/Release/
-
-# Generated output and local state at any depth
+!/PRIVACY.md
+!/CREDITS.txt
+!/assets/
+/assets/*
+!/assets/vespera-icon.png
 .DS_Store
-.build/
-.build-*/
-Build/
-*.app/
-*.dmg
-*.zip
-*.dSYM/
-*.log
-xcuserdata/
-*.xcuserstate
-.swiftpm/
-
-# Credentials, signing and private local configuration
-.env
-.env.*
-*.p12
-*.pfx
-*.key
-*.pem
-*.mobileprovision
-*.provisionprofile
-
-# User libraries and exported backups
-*.platenbackup
-Library.json
