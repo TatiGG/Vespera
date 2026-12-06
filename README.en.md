@@ -14,6 +14,8 @@ For novels, journals, letters and thoughts that deserve a little time.
 
 **Prepared beta build: Apple Silicon · macOS 13 Ventura or later**
 
+![Typing in Vespera and toggling the light by clicking the carriage](assets/vespera-demo.gif)
+
 ### Download
 
 [⬇ Download Vespera 1.0 Beta (.dmg)](https://github.com/TatiGG/Vespera/releases/download/v1.0-beta.1/Vespera-1.0-Beta.dmg)
