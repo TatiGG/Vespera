@@ -3,6 +3,7 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/README.en.md
 !/DEVELOPMENT.md
 !/KNOWN-ISSUES.md
 !/Package.swift
